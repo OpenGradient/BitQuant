@@ -51,6 +51,11 @@ PREFERRED_TOKEN_IDS = {
     "usdt": "tether",
     "usdc": "usd-coin",
     "dai": "dai",
+    # Nano: current ticker is XNO, older lists use NANO; both are one asset
+    # whose CoinGecko ID is "nano". Pinning it here also disambiguates the
+    # symbol "xno", which static/coingecko_ids.csv also lists for Xeno.
+    "xno": "nano",
+    "nano": "nano",
 }
 
 # Global maps for token resolution
